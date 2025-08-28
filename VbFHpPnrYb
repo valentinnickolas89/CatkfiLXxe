@@ -1,0 +1,22 @@
+```python
+import random
+
+list_of_numbers = [random.randint(1, 100) for _ in range(10)]
+print("List of random numbers:", list_of_numbers)
+
+for num in list_of_numbers:
+    if num % 2 == 0:
+        print(num, "is an even number.")
+    else:
+        print(num, "is an odd number.")
+
+max_number = max(list_of_numbers)
+min_number = min(list_of_numbers)
+print("Max number:", max_number)
+print("Min number:", min_number)
+
+sum_numbers = sum(list_of_numbers)
+average = sum_numbers / len(list_of_numbers)
+print("Sum of numbers:", sum_numbers)
+print("Average of numbers:", average)
+```
